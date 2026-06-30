@@ -91,17 +91,6 @@ Linear time selection algorithm to find the k-th smallest element in an unordere
 
 - Each program is self-contained and can be compiled independently
 - Programs may include sample test cases within the main function
-- Feel free to modify and experiment with the implementations for learning purposes
-
-## 🎓 Learning Outcomes
-
-By studying these programs, you'll understand:
-- Graph traversal and shortest path algorithms
-- Dynamic programming problem-solving approaches
-- Sorting and selection algorithms
-- Greedy algorithm design
-- Data structure implementations
-- Time and space complexity analysis
 
 ## 📄 License
 
@@ -109,4 +98,3 @@ This repository is for educational purposes.
 
 ---
 
-**Happy Learning! 🚀**
